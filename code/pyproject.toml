@@ -1,0 +1,17 @@
+[project]
+name = "fundy"
+version = "0.1.0"
+description = "Remote analysis side for scrappy: FastAPI/WebSocket server for DOM data."
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pyyaml",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["fundy*"]
